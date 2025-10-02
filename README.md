@@ -1,6 +1,6 @@
-# Meus Exercícios de Python para Iniciantes
+# Exercícios de Python para Iniciantes
 
-Este repositório contém uma coleção dos meus primeiros exercícios e um projeto final desenvolvidos durante meu aprendizado inicial de Python. O objetivo era praticar e solidificar os conceitos fundamentais da linguagem.
+Este repositório contém uma coleção de exercícios e um projeto final desenvolvidos com foco em aprendizado inicial de Python. O objetivo é praticar e solidificar os conceitos fundamentais da linguagem.
 
 ## 🚀 Conceitos Praticados
 
